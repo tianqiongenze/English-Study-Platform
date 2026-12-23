@@ -29,7 +29,7 @@
 
     <dependencies>
         <!-- 安全升级:BouncyCastle 1.78.1/1.81 → 1.84(由传递依赖带入,显式声明锁定;修复 CRIT CVE-2025-14813) -->
-        <dependency><groupId>org.bouncycastle</groupId><artifactId>bcprov-jdk18on</artifactId><version>1.84</version></dependency>
+        <dependency><groupId>org.bouncycastle</groupId><artifactId>bcprov-jdk18on</artifactId><version>1.85</version></dependency>
         <dependency><groupId>org.bouncycastle</groupId><artifactId>bcpkix-jdk18on</artifactId><version>1.84</version></dependency>
         <!-- Web MVC + Undertow(替代默认 Tomcat,吞吐高 15-30%、内存更低,与 bff-java 同构) -->
         <dependency>
